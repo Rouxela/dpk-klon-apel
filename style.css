@@ -1,0 +1,453 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  --text: black;
+  --link: rgb(0, 113, 227);
+  --nav: rgb(250, 250, 252);
+  --section: #f5f5f7;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+}
+
+a {
+  text-decoration: none;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* header */
+header {
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  gap: 55px;
+  background-color: rgba(23, 23, 23, 0.663);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  width: 100%;
+  z-index: 1000;
+}
+
+header img {
+  width: 20px;
+  filter: invert(1);
+}
+
+header nav {
+  display: none;
+  font-weight: 300;
+  font-size: 12px;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+header nav ul li a {
+  color: var(--section);
+}
+
+header .mobile {
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  gap: 20px;
+}
+
+header .mobile button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* hero section */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 2500px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-dark {
+  background-color: black;
+  color: whitesmoke;
+  padding-top: 5rem;
+}
+
+.hero-light {
+  background-color: rgb(245, 245, 245);
+  color: rgb(14, 14, 14);
+  padding-top: 4rem;
+}
+
+/* kontainer */
+.container-etalase {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 100%;
+  max-width: 2500px;
+  padding-inline: 10px;
+  margin: 0 auto;
+}
+
+.etalase-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 3.6rem;
+  cursor: pointer;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* latar belakang */
+.bg-light-blue {
+  background: linear-gradient(180deg, #afddef, #e7f2f7);
+  color: rgb(14, 14, 14);
+}
+.bg-gray {
+  background-color: #f5f5f7;
+  color: rgb(14, 14, 14);
+}
+.bg-black {
+  background-color: black;
+  color: var(--section);
+}
+
+/* kata */
+.product-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  z-index: 2;
+  text-align: center;
+  max-width: 600px;
+  padding-inline: 1rem;
+}
+
+.product-title {
+  font-size: 55px;
+  font-weight: 600;
+}
+
+.product-subtitle {
+  font-size: 28px;
+  font-weight: 480;
+}
+
+.etalase-item .product-title {
+  font-size: 45px;
+}
+
+/* buton */
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  z-index: 2;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--link);
+  color: whitesmoke;
+}
+.btn-primary:hover {
+  background-color: rgb(42, 120, 236);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--link);
+  border: 1.5px solid var(--link);
+}
+.btn-secondary:hover {
+  background-color: var(--link);
+  color: whitesmoke;
+}
+
+.btn-overlay {
+  background-color: #c4e6be;
+  position: absolute;
+  top: 55%;
+  padding: 0.9rem 1.5rem;
+  border-radius: 50px;
+  color: var(--text);
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.145);
+  z-index: 10;
+  font-weight: 500;
+}
+.btn-overlay:hover {
+  background-color: whitesmoke;
+}
+
+/* gambar */
+.product-image {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.hero-section .product-image img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.etalase-item img {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 2rem;
+  object-fit: contain;
+}
+
+.iphone17 .product-image img {
+  margin-top: -2rem;
+}
+.macneo .product-image img {
+  max-width: 400px;
+}
+
+/* footer */
+footer {
+  background-color: #f5f5f7;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  max-width: 970px;
+  width: 100%;
+  padding-inline: 1rem;
+}
+
+.line-gap {
+  width: 100%;
+  height: 1px;
+  background-color: #d2d2d7;
+  margin-block: 15px;
+}
+
+.top p {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 5px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding-block: 10px;
+}
+
+.faq-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.faq-question {
+  background: transparent;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding-block: 0.5rem;
+  cursor: default;
+  pointer-events: none; 
+}
+
+.faq-question span:first-child {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.faq-question .icon {
+  display: none;
+  transition: transform 0.3s ease;
+  font-size: 14px;
+}
+
+.faq-answer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.faq-answer a {
+  color: #424245;
+  font-size: 12px;
+}
+
+.faq-answer a:hover {
+  text-decoration: underline;
+}
+
+.bottom {
+  font-size: 12px;
+  padding-block: 10px;
+}
+
+.bottom a {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.bottom p {
+  color: gray;
+}
+
+.credit-text {
+  display: flex;
+  font-size: 12px;
+  justify-content: space-between;
+  padding-block: 10px 20px;
+  color: gray;
+  align-items: center;
+}
+.credit-text a {
+  color: gray;
+}
+.credit-text a:hover {
+  text-decoration: underline;
+}
+
+.policy {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.divider {
+  color: #d2d2d7;
+}
+
+/* responsiv */
+@media (min-width: 769px) {
+  header {
+    justify-content: center;
+  }
+  header nav {
+    display: flex;
+  }
+  header .mobile img.hamburger {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-title,.etalase-item .product-title {
+    font-size: 30px !important;
+  }
+  .product-subtitle,.etalase-item .product-subtitle {
+    font-size: 16px !important;
+  }
+
+  .container-etalase {
+    grid-template-columns: 1fr;
+    padding-inline: 0px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    padding-block: 0;
+  }
+
+  .faq-group {
+    gap: 0;
+  }
+  .faq-item {
+    border-bottom: 1px solid #d2d2d7;
+  }
+
+  .faq-question {
+    cursor: pointer;
+    pointer-events: auto; 
+    padding-block: 12px;
+  }
+  .faq-question span:first-child {
+    font-weight: 400;
+  }
+  .faq-question .icon {
+    display: inline-block;
+  }
+
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    margin-top: 0;
+    gap: 12px;
+    padding-inline: 15px;
+    transition:
+      max-height 0.3s ease,
+      padding 0.3s ease;
+  }
+
+  .faq-item.active .faq-answer {
+    max-height: 400px;
+    padding-bottom: 15px;
+  }
+  .faq-item.active .icon {
+    transform: rotate(180deg);
+  }
+
+  .credit-text {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .policy {
+    flex-wrap: wrap;
+  }
+  .divider {
+    display: none;
+  }
+}
